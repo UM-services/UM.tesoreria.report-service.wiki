@@ -1,0 +1,291 @@
+# Issues Cerrados - Servicio de Reportes
+
+## #19: feat: configurar GitHub Pages y documentación automática #18
+**Creado:** 2025-02-15T09:40:28+00:00
+**Cerrado:** 2025-02-15T09:40:46+00:00
+
+**Milestone:** Documentación
+
+**Labels:** documentation
+
+- Agregar workflow pages.yml para GitHub Actions
+- Configurar Jekyll con tema Cayman
+- Implementar scripts Python para generación automática
+- Crear estructura inicial de documentación
+- Actualizar banner.txt con diseño mejorado
+
+Closes #18
+
+---
+
+## #18: Configurar GitHub Pages y sistema de documentación automática
+**Creado:** 2025-02-15T09:34:34+00:00
+**Cerrado:** 2025-02-15T09:40:48+00:00
+
+**Labels:** documentation
+
+Title: Configurar GitHub Pages y sistema de documentación automática
+
+## Descripción
+Se necesita implementar un sistema de documentación automática utilizando GitHub Pages y un workflow de GitHub Actions que mantenga sincronizada la documentación con los cambios en el proyecto.
+
+## Cambios implementados
+1. Workflow de GitHub Actions (`pages.yml`)
+   - Configuración de permisos y tokens
+   - Automatización para generación de docs y wiki
+   - Triggers para actualización automática
+
+2. Configuración de Jekyll (`_config.yml`)
+   - Tema Cayman
+   - Configuración básica del sitio
+   - Procesamiento de Markdown
+
+3. Scripts de Python para generación de contenido
+   - `fetch_github_data.py`: Obtención de datos de GitHub
+   - `generate_docs.py`: Generación de documentación
+   - `generate_wiki.py`: Mantenimiento de wiki
+
+4. Página inicial (`index.md`)
+   - Descripción del proyecto
+   - Enlaces a secciones principales
+   - Estructura de navegación
+
+## Tareas pendientes
+- [ ] Verificar permisos del token WIKI_TOKEN
+- [ ] Probar la generación automática de documentación
+- [ ] Validar la sincronización de la wiki
+- [ ] Revisar el estilo y formato de las páginas generadas
+- [ ] Documentar el proceso de mantenimiento
+
+## Impacto
+- Mejora en la documentación del proyecto
+- Automatización de procesos de documentación
+- Mejor accesibilidad a la información del proyecto
+
+Labels: documentation, enhancement, automation
+
+---
+
+## #17: feat: actualizar versiones de dependencias #16
+**Creado:** 2025-01-31T12:29:27+00:00
+**Cerrado:** 2025-01-31T12:31:35+00:00
+
+**Milestone:** Update dependencies version
+
+**Labels:** enhancement
+
+- Spring Boot: 3.4.1 → 3.4.2
+- Kotlin: 2.1.0 → 2.1.10
+- SpringDoc OpenAPI: 2.7.0 → 2.8.4
+
+Las actualizaciones incluyen mejoras de seguridad y rendimiento. Pruebas ejecutadas satisfactoriamente.
+
+Closes #16
+
+---
+
+## #16: Actualizar versiones de dependencias del proyecto
+**Creado:** 2025-01-31T12:24:09+00:00
+**Cerrado:** 2025-01-31T12:31:37+00:00
+
+**Milestone:** Update dependencies version
+
+## Descripción
+Es necesario actualizar las siguientes dependencias del proyecto para mantener la seguridad y aprovechar las últimas mejoras:
+
+- Spring Boot: 3.4.1 → 3.4.2
+- Kotlin: 2.1.0 → 2.1.10
+- SpringDoc OpenAPI: 2.7.0 → 2.8.4
+
+## Cambios necesarios
+Los siguientes cambios deben realizarse en el archivo `pom.xml`:
+
+```xml
+<!-- Parent -->
+<parent>
+<groupId>org.springframework.boot</groupId>
+<artifactId>spring-boot-starter-parent</artifactId>
+<version>3.4.2</version>
+<relativePath/>
+</parent>
+<!-- Properties -->
+<properties>
+<kotlin.version>2.1.10</kotlin.version>
+</properties>
+<!-- Dependencies -->
+<dependency>
+<groupId>org.springdoc</groupId>
+<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+<version>2.8.4</version>
+</dependency>
+```
+
+## Justificación
+- La actualización de Spring Boot incluye correcciones de seguridad y mejoras de rendimiento
+- La nueva versión de Kotlin proporciona nuevas características y optimizaciones
+- SpringDoc OpenAPI actualizado para mejor compatibilidad y nuevas funcionalidades
+
+## Tareas
+- [ ] Actualizar versión de Spring Boot a 3.4.2
+- [ ] Actualizar versión de Kotlin a 2.1.10
+- [ ] Actualizar versión de SpringDoc OpenAPI a 2.8.4
+- [ ] Ejecutar pruebas para verificar compatibilidad
+- [ ] Verificar que la documentación OpenAPI funcione correctamente
+
+## Impacto
+- Bajo riesgo: actualizaciones de versiones menores
+- Se requiere realizar pruebas completas antes de implementar en producción
+
+Labels: dependencies, enhancement, maintenance
+
+---
+
+## #15: build(deps): bump spring-boot-starter-parent from 3.4.0 to 3.4.1
+**Creado:** 2024-12-28T19:13:01+00:00
+**Cerrado:** 2024-12-28T19:16:04+00:00
+
+Sin descripción
+
+---
+
+## #14: Actualización de Spring Boot a la versión 3.4.1
+**Creado:** 2024-12-28T19:10:19+00:00
+**Cerrado:** 2024-12-28T19:16:05+00:00
+
+**Labels:** enhancement
+
+## 📦 Actualización de Spring Boot a la versión 3.4.1
+
+### Descripción
+Actualización de la versión de Spring Boot de 3.4.0 a 3.4.1 en el archivo `pom.xml`.
+
+### Cambios realizados
+- Se modificó la versión del `spring-boot-starter-parent` de `3.4.0` a `3.4.1`
+
+### Motivación
+Mantener el proyecto actualizado con la última versión de Spring Boot para beneficiarnos de:
+- Correcciones de bugs
+- Mejoras de seguridad
+- Optimizaciones de rendimiento
+
+### Tipo de cambio
+- [x] Actualización de dependencia
+- [ ] Nueva funcionalidad
+- [ ] Corrección de bug
+- [ ] Documentación
+
+### Checklist
+- [ ] Ejecutar suite de tests
+- [ ] Verificar que la aplicación inicia correctamente
+- [ ] Revisar logs en busca de errores
+- [ ] Actualizar documentación si es necesario
+
+### Referencias
+- [Spring Boot 3.4.1 Release Notes](https://github.com/spring-projects/spring-boot/releases/tag/v3.4.1)
+
+---
+
+## #13: Upgrading versions spring boot 3.4.0 - spring cloud 2024.0.0 - spring…
+**Creado:** 2024-12-06T07:41:01+00:00
+**Cerrado:** 2024-12-06T07:41:09+00:00
+
+…doc 2.7.0
+
+---
+
+## #12: Upgrading versions
+**Creado:** 2024-12-01T16:33:29+00:00
+**Cerrado:** 2024-12-01T16:33:37+00:00
+
+Sin descripción
+
+---
+
+## #11: Upgrading versions
+**Creado:** 2024-10-29T09:46:26+00:00
+**Cerrado:** 2024-10-29T09:46:36+00:00
+
+Sin descripción
+
+---
+
+## #10: Upgrading versions
+**Creado:** 2024-10-02T08:44:22+00:00
+**Cerrado:** 2024-10-02T08:44:29+00:00
+
+Sin descripción
+
+---
+
+## #9: Configuration changed
+**Creado:** 2024-09-11T18:49:06+00:00
+**Cerrado:** 2024-09-11T18:49:36+00:00
+
+Sin descripción
+
+---
+
+## #8: Thining Dockerfile
+**Creado:** 2024-09-09T09:29:58+00:00
+**Cerrado:** 2024-09-09T09:30:03+00:00
+
+Sin descripción
+
+---
+
+## #7: Updating maven dependencies
+**Creado:** 2024-08-08T21:33:55+00:00
+**Cerrado:** 2024-08-08T21:34:03+00:00
+
+Sin descripción
+
+---
+
+## #6: Recibo Controller changed to sender service
+**Creado:** 2024-08-05T09:23:28+00:00
+**Cerrado:** 2024-08-05T09:23:36+00:00
+
+Sin descripción
+
+---
+
+## #5: Update README.md
+**Creado:** 2024-07-28T17:29:13+00:00
+**Cerrado:** 2024-07-28T17:29:18+00:00
+
+Sin descripción
+
+---
+
+## #4: Implementando facturador
+**Creado:** 2024-07-28T14:47:47+00:00
+**Cerrado:** 2024-07-28T14:48:01+00:00
+
+Sin descripción
+
+---
+
+## #3: Pipeline improved
+**Creado:** 2024-07-27T16:28:14+00:00
+**Cerrado:** 2024-07-27T16:28:22+00:00
+
+Sin descripción
+
+---
+
+## #2: Upgrading versiones and moving to eureka
+**Creado:** 2024-07-22T00:15:44+00:00
+**Cerrado:** 2024-07-22T00:15:52+00:00
+
+Sin descripción
+
+---
+
+## #1: Upgrade versions
+**Creado:** 2024-07-06T08:55:07+00:00
+**Cerrado:** 2024-07-06T08:55:15+00:00
+
+Sin descripción
+
+---
+
