@@ -1,5 +1,17 @@
 # Issues Cerrados - Servicio de Reportes
 
+## #23: docs: actualiza documentación y dependencias - Agrega CHANGELOG.md si…
+**Creado:** 2025-03-29T16:05:39+00:00
+**Cerrado:** 2025-03-29T16:06:14+00:00
+
+**Milestone:** Update dependencies version
+
+**Labels:** documentation, enhancement
+
+…guiendo formato Keep a Changelog - Actualiza README.md con nuevas características y soporte Docker - Actualiza versiones de dependencias: Spring Boot 3.4.4, Kotlin 2.1.20, Spring Cloud 2024.0.1, SpringDoc OpenAPI 2.8.6 - Closes #1
+
+---
+
 ## #22: Actualización de Documentación y Dependencias
 **Creado:** 2025-03-29T16:02:13+00:00
 **Cerrado:** 2025-03-29T16:03:27+00:00
