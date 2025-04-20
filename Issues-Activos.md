@@ -3,6 +3,8 @@
 ## #24: Migración de DTOs de Kotlin a Java
 **Creado:** 2025-04-20T23:22:58+00:00
 
+**Milestone:** Gestión de chequeras
+
 **Labels:** enhancement
 
 # Migración de DTOs de Kotlin a Java
