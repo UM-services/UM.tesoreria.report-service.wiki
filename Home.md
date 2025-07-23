@@ -1,13 +1,15 @@
-# UM Tesorería Report Service
+# 📋 Wiki del Proyecto UM Haberes Core Service
 
-Bienvenido a la Wiki del Servicio de Reportes de UM Tesorería.
+Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
 
-## Propósito
+Toda la **documentación detallada, interactiva y actualizada** se encuentra en nuestro sitio de **GitHub Pages**.
 
-El Servicio de Reportes es el componente encargado de la generación y gestión de documentos PDF, facturas electrónicas y otros reportes para la infraestructura de UM Tesorería.
+## ➡️ [Acceder a la Documentación Principal](https://um-services.github.io/UM.tesoreria.report-service/)
 
-## Navegación Rápida
+---
 
-- [[Milestones]]
-- [[Issues-Activos]]
-- [[Issues-Cerrados]]
+### Accesos Directos a GitHub
+
+*   **[Issues](https://github.com/UM-services/UM.tesoreria.report-service/issues)**: Ver todos los issues, abiertos y cerrados.
+*   **[Pull Requests](https://github.com/UM-services/UM.tesoreria.report-service/pulls)**: Ver todos los Pull Requests.
+*   **[Milestones](https://github.com/UM-services/UM.tesoreria.report-service/milestones)**: Ver el progreso de los hitos del proyecto.
